@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>C:/Users/Druan/Desktop/images/20.ico</file>
+        <file>C:/Users/Druan/Desktop/images/103.bmp</file>
+        <file>C:/Users/Druan/Desktop/images/120.bmp</file>
+        <file>C:/Users/Druan/Desktop/images/430.bmp</file>
+        <file>C:/Users/Druan/Desktop/images/BLD.BMP</file>
+        <file>C:/Users/Druan/Desktop/images/cut.bmp</file>
+        <file>C:/Users/Druan/Desktop/images/DBLUNDR.BMP</file>
+        <file>C:/Users/Druan/Desktop/images/exit.bmp</file>
+        <file>C:/Users/Druan/Desktop/images/ITL.BMP</file>
+        <file>C:/Users/Druan/Desktop/images/new2.bmp</file>
+        <file>C:/Users/Druan/Desktop/images/open3.bmp</file>
+        <file>C:/Users/Druan/Desktop/images/paste.bmp</file>
+        <file>C:/Users/Druan/Desktop/images/UNDRLN.BMP</file>
+        <file>C:/Users/Druan/Desktop/images/WORDUNDR.BMP</file>
+    </qresource>
+</RCC>
